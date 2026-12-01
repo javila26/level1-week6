@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Community Learning Hub</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <p class="eyebrow">Community Learning Hub</p>
+      <h1>Try a local welcome form</h1>
+      <p>A form can read text and update this page without sending data anywhere.</p>
+    </header>
+    <main>
+      <section class="card" aria-labelledby="welcome-title">
+        <h2 id="welcome-title">Introduce a fictional visitor</h2>
+        <form id="welcome-form">
+          <label for="nickname-input">Fictional nickname</label>
+          <input id="nickname-input" type="text" autocomplete="off" />
+          <button type="submit">Show welcome</button>
+        </form>
+        <p id="welcome-message" aria-live="polite">Enter a fictional nickname.</p>
+      </section>
+    </main>
+    <footer>
+      <p>All activities, names and locations are fictional classroom content.</p>
+    </footer>
+  </body>
+
+  <script src="script.js" defer></script>
+</html>
