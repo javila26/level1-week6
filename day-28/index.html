@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Community Learning Hub</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="page-header">
+      <p class="eyebrow">Community Learning Hub</p>
+      <h1>Find a beginner activity</h1>
+      <p>Search this fictional collection without changing the original data.</p>
+    </header>
+    <main>
+      <section class="card" aria-labelledby="finder-title">
+        <h2 id="finder-title">Search by activity title</h2>
+        <form id="search-form">
+          <label for="search-input">Title contains</label>
+          <input id="search-input" type="search" autocomplete="off" aria-describedby="search-help" />
+          <button type="submit">Search</button>
+        </form>
+        <p id="search-help">Leave the search empty to show every activity.</p>
+        <p id="result-status" aria-live="polite"></p>
+        <ul id="activity-list"></ul>
+      </section>
+    </main>
+    <footer>
+      <p>All activities, names and locations are fictional classroom content.</p>
+    </footer>
+  </body>
+</html>
